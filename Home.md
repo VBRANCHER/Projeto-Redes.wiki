@@ -1,11 +1,11 @@
 # Situações de Plano de Contingência do Negócio
 
 ## **3.1 PCN 1 - Nagios**
-* Tempo estimado: 1 a 5 minutos
-* Requisitos necessários: Conhecimento Linux Debian/Ubuntu 
-* Responsáveis: Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br)
+* **Tempo estimado:** 1 a 5 minutos
+* **Requisitos necessários:** Conhecimento Linux Debian/Ubuntu 
+* **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br)
 
-**Estratégia:** Recuperar funcionamento do Nagios em caso de queda de energia ou falha da aplicação.
+### **Estratégia:** Recuperar funcionamento do Nagios em caso de queda de energia ou falha da aplicação.
 
 
 **Ação 1:** Acessar 192.168.100.33/nagiosxi e veríficar a saída
@@ -19,12 +19,12 @@
 
 
 ## **3.1 PCN 2 - Vmware**
-**Tempo estimado:** 10 a 20 minutos
-**Requisitos necessários:** Permissão de acesso ao console Vmware Vsphere e Vmware ESXi e estar contido em um dos responsáveis da função.
+* **Tempo estimado:** 10 a 20 minutos
 
-**Estratégia:** Falha no funcionamento da máquina virtual e recuperação via cópia de arquivo VMDK.
+* **Requisitos necessários:** Permissão de acesso ao console Vmware Vsphere e Vmware ESXi e estar contido em um dos responsáveis da função.
+* **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
 
-**Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
+### **Estratégia:** Falha no funcionamento da máquina virtual e recuperação via cópia de arquivo VMDK.
 
 **Ação 1:** Verificar a causa da falha de funcionamento e apontar para os responsáveis (Caso ambos não estejam presentes terceirizar o uso para um colega).
 
@@ -41,11 +41,10 @@
 
 ## **3.3 Rede SENAI**
 
-**Tempo estimado:** 20 a 50 minutos
+* **Tempo estimado:** 20 a 50 minutos
+* **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
 
-**Estratégia:** Veríficar falha de rede reestruturando a rede do SENAI.
-
-**Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
+### **Estratégia:** Veríficar falha de rede reestruturando a rede do SENAI.
 
 **Ação 1:** Ter acesso ao laboraório.
 
