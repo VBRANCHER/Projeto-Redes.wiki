@@ -20,7 +20,7 @@
 
 **Estratégia:** Falha no funcionamento da máquina virtual e recuperação via cópia de arquivo VMDK.
 
-**Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vi**nicius_nascimento6@estudante.sc.senai.br).
+**Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
 
 **Ação 1:** Verificar a causa da falha de funcionamento e apontar para os responsáveis (Caso ambos não estejam presentes terceirizar o uso para um colega).
 **Ação 2:** Utilizar seu recurso de backup (citado um exemplo no tópico 2.5.2) e aplicá-lo
@@ -33,5 +33,16 @@
 
 
 3.3 Rede
+Tempo estimado: 20 a 50 minutos
 
-Responsáveis: Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
+
+**Estratégia:** Veríficar falha de rede reestruturando a rede do SENAI.
+**Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
+**Ação 1:** Ter acesso ao laboraório.
+**Ação 2:** Veríficar pelo rack/storage sua conectividade
+**Ação 3:** Veríficar estrutura aplicada, lógica e física.
+**Ação 4:** Validar procedimento feito e seu funcionamento (pode até ser um ping dependendo do endereço de IP onde voce quer conectar)
+
+**Retorno à normalidade:** Rede funcionando normalmente 
+ 
+
