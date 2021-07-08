@@ -1,9 +1,10 @@
 # Situações de Plano de Contingência do Negócio
 
-## **3.1 PCN 1 - Nagios**
+## **3.1 PCN 1 - Ambiente de Monitoramento - Nagios**
 * **Tempo estimado:** 1 a 5 minutos
 * **Requisitos necessários:** Conhecimento Linux Debian/Ubuntu 
-* **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br)
+* **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) - Principal
+ Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br) - Suplente
 
 ### **Estratégia:** Recuperar funcionamento do Nagios em caso de queda de energia ou falha da aplicação.
 
@@ -18,7 +19,7 @@
 
 
 
-## **3.1 PCN 2 - Vmware**
+## **3.1 PCN 2 - Uso de máquinas virtuais - Vmware**
 * **Tempo estimado:** 10 a 20 minutos
 
 * **Requisitos necessários:** Permissão de acesso ao console Vmware Vsphere e Vmware ESXi e estar contido em um dos responsáveis da função.
@@ -39,7 +40,7 @@
 
 
 
-## **3.3 Rede SENAI**
+## **3.3 Rede Internet interno SENAI **
 
 * **Tempo estimado:** 20 a 50 minutos
 * **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
