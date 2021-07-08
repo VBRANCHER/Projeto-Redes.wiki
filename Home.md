@@ -1,3 +1,5 @@
+# Situações de Plano de Contingência do Negócio
+
 ## **3.1 PCN 1 - Nagios**
 * Tempo estimado: 1 a 5 minutos
 * Requisitos necessários: Conhecimento Linux Debian/Ubuntu 
@@ -32,12 +34,14 @@
 
 
 
-3.3 Rede
-Tempo estimado: 20 a 50 minutos
+## **3.3 Rede SENAI**
 
+**Tempo estimado:** 20 a 50 minutos
 
 **Estratégia:** Veríficar falha de rede reestruturando a rede do SENAI.
+
 **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
+
 **Ação 1:** Ter acesso ao laboraório.
 **Ação 2:** Veríficar pelo rack/storage sua conectividade
 **Ação 3:** Veríficar estrutura aplicada, lógica e física.
