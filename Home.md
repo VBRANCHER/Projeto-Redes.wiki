@@ -9,7 +9,9 @@
 
 
 **Ação 1:** Acessar 192.168.100.33/nagiosxi e veríficar a saída
+
 **Ação 2:** Em caso de erro tente executar o comando de recuperação de banco de dados. ./usr/local/nagiosxi/scripts/repair_databases.sh
+
 **Ação 3:** Validar com um dos responsáveis da ação, caso não volte como esperado, acione-os para uma solução mais detalhada.
 
 **Retorno à normalidade:** O endereço acessa o painel do Nagios normalmente.
@@ -25,8 +27,11 @@
 **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
 
 **Ação 1:** Verificar a causa da falha de funcionamento e apontar para os responsáveis (Caso ambos não estejam presentes terceirizar o uso para um colega).
+
 **Ação 2:** Utilizar seu recurso de backup (citado um exemplo no tópico 2.5.2) e aplicá-lo
+
 **Ação 3:** Estar em conformidade com todos os arquivos necessários para restauração.
+
 **Ação 4:** Recompor os HDs virtuais e validar o funcionamento. Caso não funcione, busque outro método aplicável.
 
 **Retorno à normalidade:** A máquina virtual estar em pleno funcionamento via VMware.
@@ -43,8 +48,11 @@
 **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
 
 **Ação 1:** Ter acesso ao laboraório.
-**Ação 2:** Veríficar pelo rack/storage sua conectividade
+
+**Ação 2:** Veríficar pelo rack/storage sua conectividade.
+
 **Ação 3:** Veríficar estrutura aplicada, lógica e física.
+
 **Ação 4:** Validar procedimento feito e seu funcionamento (pode até ser um ping dependendo do endereço de IP onde voce quer conectar)
 
 **Retorno à normalidade:** Rede funcionando normalmente 
