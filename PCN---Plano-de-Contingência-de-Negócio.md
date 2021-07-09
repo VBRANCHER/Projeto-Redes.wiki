@@ -17,13 +17,14 @@
 
 **Retorno à normalidade:** O endereço acessa o painel do Nagios normalmente.
 
+Caso não retornar, [ver PRD](https://github.com/VBRANCHER/Projeto-Redes/wiki/PRD---Plano-de-Recupera%C3%A7%C3%A3o-de-Desastres)
 
 
 ## **3.1 PCN 2 - Uso de máquinas virtuais - Vmware**
 * **Tempo estimado:** 10 a 20 minutos
 
 * **Requisitos necessários:** Permissão de acesso ao console Vmware Vsphere e Vmware ESXi e estar contido em um dos responsáveis da função.
-* **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
+* **Responsáveis:** Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
 
 ### **Estratégia:** Falha no funcionamento da máquina virtual e recuperação via cópia de arquivo VMDK.
 
@@ -37,13 +38,13 @@
 
 **Retorno à normalidade:** A máquina virtual estar em pleno funcionamento via VMware.
 
-
+Caso não retornar, [ver PRD](https://github.com/VBRANCHER/Projeto-Redes/wiki/PRD---Plano-de-Recupera%C3%A7%C3%A3o-de-Desastres)
 
 
 ## **3.3 Rede Internet interno SENAI **
 
 * **Tempo estimado:** 20 a 50 minutos
-* **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) e Vinícius Nascimento (vinicius_nascimento6@estudante.sc.senai.br).
+* **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br).
 
 ### **Estratégia:** Veríficar falha de rede reestruturando a rede do SENAI.
 
@@ -57,4 +58,4 @@
 
 **Retorno à normalidade:** Rede funcionando normalmente 
  
-
+Caso não retornar, [ver PRD](https://github.com/VBRANCHER/Projeto-Redes/wiki/PRD---Plano-de-Recupera%C3%A7%C3%A3o-de-Desastres)
