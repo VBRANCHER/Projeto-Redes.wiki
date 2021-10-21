@@ -1,6 +1,6 @@
 # Situações de Plano de Contingência do Negócio
 
-## **3.1 PCN 1 - Ambiente de Monitoramento - Nagios**
+## **3.1 PCN 1 - Ambiente de Monitoramento de Servidores/Serviços**
 * **Tempo estimado:** 1 a 5 minutos
 * **Requisitos necessários:** Conhecimento Linux Debian/Ubuntu 
 * **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br) - Principal
@@ -20,7 +20,7 @@
 Caso não retornar, [ver PRD](https://github.com/VBRANCHER/Projeto-Redes/wiki/PRD---Plano-de-Recupera%C3%A7%C3%A3o-de-Desastres)
 
 
-## **3.1 PCN 2 - Uso de máquinas virtuais - Vmware**
+## **3.1 PCN 2 - Uso de máquinas virtuais**
 * **Tempo estimado:** 10 a 20 minutos
 
 * **Requisitos necessários:** Permissão de acesso ao console Vmware Vsphere e Vmware ESXi e estar contido em um dos responsáveis da função.
@@ -36,7 +36,7 @@ Caso não retornar, [ver PRD](https://github.com/VBRANCHER/Projeto-Redes/wiki/PR
 
 **Ação 4:** Recompor os HDs virtuais e validar o funcionamento. Caso não funcione, busque outro método aplicável.
 
-**Retorno à normalidade:** A máquina virtual estar em pleno funcionamento via VMware.
+**Retorno à normalidade:** A máquina virtual estar em pleno funcionamento.
 
 Caso não retornar, [ver PRD](https://github.com/VBRANCHER/Projeto-Redes/wiki/PRD---Plano-de-Recupera%C3%A7%C3%A3o-de-Desastres)
 
