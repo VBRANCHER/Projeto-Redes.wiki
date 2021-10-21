@@ -4,7 +4,7 @@ Ação 1 - Em caso de falha de backup, reiniciar o serviço
 
 Ação 2 - Se o problema persistir reiniciar o servidor
 
-Ação 3 - Em nenhuma solução, tente reiniciar o cluster (Vmware)
+Ação 3 - Em nenhuma solução, tente reiniciar o cluster 
 
 ## **PCN 2 - Uso de máquinas virtuais**
 
