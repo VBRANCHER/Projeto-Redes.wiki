@@ -15,7 +15,7 @@
 
 **Ação 3:** Validar com um dos responsáveis da ação, caso não volte como esperado, acione-os para uma solução mais detalhada.
 
-**Retorno à normalidade:** O endereço acessa o painel do Nagios normalmente.
+**Retorno à normalidade:** O endereço acessa o painel do Software normalmente.
 
 Caso não retornar, [ver PRD](https://github.com/VBRANCHER/Projeto-Redes/wiki/PRD---Plano-de-Recupera%C3%A7%C3%A3o-de-Desastres)
 
@@ -41,12 +41,12 @@ Caso não retornar, [ver PRD](https://github.com/VBRANCHER/Projeto-Redes/wiki/PR
 Caso não retornar, [ver PRD](https://github.com/VBRANCHER/Projeto-Redes/wiki/PRD---Plano-de-Recupera%C3%A7%C3%A3o-de-Desastres)
 
 
-## **3.3 Rede Internet interno SENAI **
+## **3.3 Rede Internet interno **
 
 * **Tempo estimado:** 20 a 50 minutos
 * **Responsáveis:** Vinícius Almada (vinicius_almada@estudante.sc.senai.br).
 
-### **Estratégia:** Veríficar falha de rede reestruturando a rede do SENAI.
+### **Estratégia:** Veríficar falha de rede reestruturando a rede interna da corporação.
 
 **Ação 1:** Ter acesso ao laboraório.
 
