@@ -1,4 +1,4 @@
-# ** Planos de Contingência **
+# **Planos de Contingência **
  • Documentos que registram ações e comportamentos
 
  • Situações específicas ou extremas de catástrofe
